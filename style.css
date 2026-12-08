@@ -1,0 +1,8 @@
+body{background-color: #1428;font-family: Arial, sans-serif;line-height:1.6;}
+h1{color:#f3;font-size:50px;text-shadow: #555555 10px 10px 5px; text-align:center;}
+p{color:#110000;padding:15px;}
+input[type="submit"] {   background-color: #007b;   color: white;   padding: 10px   20px ;   border: none;   border-radius: 5px ; }  input[type="submit"] :hover {   background-color: #0056b3 ;}
+p {font-size: 25px;color: #f3;line-height: 1.5;}
+h1{font-size: 50px;color: #f3;line-height: 1.5;}
+h4{font-size: 25px;color: #f3;line-height: 1.5;}
+h3{font-size: 25px;color: #f3;line-height: 1.5;}
